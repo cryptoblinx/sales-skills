@@ -1,4 +1,15 @@
-# sales-skills
+<h1 align="center">Welcome to sales-skills 👋</h1>
+<p>
+  <a href="https://github.com/cryptoblinx/sales-skills/graphs/commit-activity" target="_blank">
+    <img alt="Maintenance" src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" />
+  </a>
+  <a href="LICENSE" target="_blank">
+    <img alt="License: AGPL-3.0" src="https://img.shields.io/github/license/cryptoblinx/sales-skills" />
+  </a>
+  <img alt="Claude Code skills" src="https://img.shields.io/badge/Claude%20Code-skills-orange" />
+</p>
+
+> Thirteen Claude Code skills for sales conversations in text: cold outreach, objections, pricing, closing and walking away.
 
 Thirteen [Claude Code](https://claude.com/claude-code) skills for sales conversations held in
 text: cold DMs, email threads, LinkedIn, WhatsApp. Each skill is one short page that tells
@@ -66,7 +77,24 @@ are common ground in negotiation and persuasion writing. If you want the long ve
 Voss's *Never Split the Difference* and Robert Cialdini's *Influence* are good places to
 start. The wording and the way the skills fit together are this project's own.
 
-## License
+## Author
 
-[GNU Affero General Public License v3.0](LICENSE). Use them, change them and share them; if
-you share a changed version, it stays under the same license.
+👤 **cryptoblinx**
+
+* GitHub: [@cryptoblinx](https://github.com/cryptoblinx)
+
+## 🤝 Contributing
+
+Contributions, issues and feature requests are welcome!<br />Feel free to check the [issues page](https://github.com/cryptoblinx/sales-skills/issues).
+
+## Show your support
+
+Give a ⭐️ if this project helped you!
+
+## 📝 License
+
+Copyright © 2026 [cryptoblinx](https://github.com/cryptoblinx).<br />
+This project is [AGPL-3.0](LICENSE) licensed. Use them, change them and share them; if you share a changed version, it stays under the same license.
+
+***
+_This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
